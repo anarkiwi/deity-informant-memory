@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deity-informant-memory"
+version = "0.1.0"
+description = "Memory layout and overrun analysis from resolved execution evidence"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Compilers",
+]
+dependencies = ["deity-informant-ir==0.1.0", "msgspec>=0.19", "numpy>=2"]
+
+[project.urls]
+Repository = "https://github.com/anarkiwi/deity-informant-memory"
+
+[project.optional-dependencies]
+dev = [
+    "black",
+    "build",
+    "pylint",
+    "pysayme>=0.17",
+    "pytest",
+    "pytest-cov",
+    "pytest-timeout",
+    "pytest-xdist",
+]
+
+[tool.setuptools]
+packages = ["deity_informant_memory"]
+
+[tool.setuptools.package-data]
+deity_informant_memory = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+timeout = 60
+
+[tool.coverage.run]
+source = ["deity_informant_memory"]
+
+[tool.black]
+line-length = 100
+
+[tool.pylint.format]
+max-line-length = 100
+
+[tool.pylint."messages control"]
+disable = [
+    "duplicate-code",
+    "invalid-name",
+    "missing-class-docstring",
+    "missing-function-docstring",
+    "too-few-public-methods",
+    "too-many-locals",
+    "too-many-branches",
+    "too-many-statements",
+    "too-many-return-statements",
+    "too-many-instance-attributes",
+]
+
+[tool.pysayme]
+roots = ["deity_informant_memory", "tests"]
+strict-roots = true
+strict-reasons = true
+behaviour = true

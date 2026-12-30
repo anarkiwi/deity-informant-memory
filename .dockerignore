@@ -1,0 +1,11 @@
+*
+!pyproject.toml
+!README.md
+!LICENSE
+!NOTICE
+!MANIFEST.in
+!docs/
+!deity_informant_memory/
+!tests/
+**/__pycache__/
+**/*.pyc

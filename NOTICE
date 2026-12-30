@@ -1,0 +1,9 @@
+Deity Informant Memory
+
+Layout algorithms and regression tests adapted from darc-cyty,
+5ee378ff2b5c2b1a321503260b9167542a747a6a.
+https://github.com/anarkiwi/darc-cyty
+Josh Bailey and darc-cyty contributors, Apache License 2.0.
+
+This distribution uses resolved access and data-flow records. The synthetic
+fixtures contain facts and labels prepared from the darc-cyty test programs.
