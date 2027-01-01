@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "deity-informant-memory"
-version = "0.1.0"
+version = "0.1.1"
 description = "Memory layout and overrun analysis from resolved execution evidence"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -15,7 +15,7 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: Software Development :: Compilers",
 ]
-dependencies = ["deity-informant-ir==0.1.0", "msgspec>=0.19", "numpy>=2"]
+dependencies = ["deity-informant-ir>=0.1,<0.2", "msgspec>=0.19", "numpy>=2"]
 
 [project.urls]
 Repository = "https://github.com/anarkiwi/deity-informant-memory"
