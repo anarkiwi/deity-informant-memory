@@ -7,5 +7,6 @@
 !docs/
 !deity_informant_memory/
 !tests/
+!tools/
 **/__pycache__/
 **/*.pyc
